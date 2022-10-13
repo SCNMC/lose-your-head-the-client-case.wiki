@@ -17,14 +17,18 @@ Wij hebben deze afbeelding als referentie genomen om een andere aanpak te nemen 
 Het is beter om concreet te zijn door een situatie te benoemen, de motivatie (dus geen actie) en de verwachte uitkomst. Met deze informatie hebben wij jobs stories gemaakt ipv user stories. 
 
 De job stories zijn hier te vinden:
+* [Job stories](https://github.com/SCNMC/lose-your-head-the-client-case/wiki/Job-stories)
 
 
 ## ✏️ Ontwerpen
+Wij zijn daarna verder gegaan met het bedenken van een datamodel op basis van de content analyse.
 
-### Mijn Data model:
+### Data modelen:
+* [Shauri](https://github.com/SCNMC/lose-your-head-content-first/wiki/Data-model)
+* [Nandita](https://github.com/NBadeloe/lose-your-head-content-first/wiki/content-analyse#datamodel-cms-en-document-outline)
 
 
-
+Omdat de opdracht gever al een bestaande cms heeft hebben wij dit gebruikt inplaats.
 
 ### Digitale ontwerpen
 
