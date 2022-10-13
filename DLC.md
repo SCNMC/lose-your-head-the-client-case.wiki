@@ -87,6 +87,7 @@ Nandita:
 
 ## 🖥️ Integreren 
 
+Integreren hebben wij gedaan via Vercell
 
 
 
