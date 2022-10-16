@@ -5,12 +5,12 @@
 ### Homepage
 <img width="500" alt="Schermafbeelding 2022-10-13 om 21 27 48" src="https://user-images.githubusercontent.com/90189750/195691689-25ab29bb-b5a4-42b4-b406-d93818bda89d.png">
 
+Onderbouwing: de reden voor dit gekozen ontwerp is omdat het vorige design niet plezierig is om naar te kijken. Een website met veel tekst hoort je aandacht te houden. Vandaar dat ik meer voor een "clean" design ben gegaan. Dit oogt prettiger en rustgevender. Ik ben ook meer voor een moderne aanpak gegaan. Zelf heb ik gekeken naar trends die in zijn en hierop heb ik dit design gemaakt. Het hamburger menu heb ik gekozen omdat dit netjes oogt. Feedback die ik op het menu heb gekregen is dat er niet veel menu opties zijn dus dat ik even na moet gaan of een hamburger menu voor desktop wel de beste keuze is.
+
 
 ### Detailpage variatie 1
 
 <img width="500" alt="Schermafbeelding 2022-10-13 om 21 28 50" src="https://user-images.githubusercontent.com/90189750/195691883-55a7228c-f502-44d5-8497-d21ff06a404e.png">
-
-Onderbouwing: de reden voor dit gekozen ontwerp is omdat het vorige design niet plezierig is om naar te kijken. Een website met veel tekst hoort je aandacht te houden. Vandaar dat ik meer voor een "clean" design ben gegaan. Dit oogt prettiger en rustgevender. Ik ben ook meer voor een moderne aanpak gegaan. Zelf heb ik gekeken naar trends die in zijn en hierop heb ik dit design gemaakt. Het hamburger menu heb ik gekozen omdat dit netjes oogt. Feedback die ik op het menu heb gekregen is dat er niet veel menu opties zijn dus dat ik even na moet gaan of een hamburger menu voor desktop wel de beste keuze is.
 
 ### Detailpage variatie 2
 
