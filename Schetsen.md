@@ -12,6 +12,8 @@ Onderbouwing: de reden voor dit gekozen ontwerp is omdat het vorige design niet 
 
 <img width="500" alt="Schermafbeelding 2022-10-13 om 21 28 50" src="https://user-images.githubusercontent.com/90189750/195691883-55a7228c-f502-44d5-8497-d21ff06a404e.png">
 
+Onderbouwing: Dit is het gekozen ontwerp voor de detailpage. De detailpage houd natuurlijk dezelfde naviatie. Wel hebben wij gekozen om de hero section wat anders te maken. Wij hebben gekozen om grote teksten te gebruiken en van de afbeelding een hoek uit te snijden dat aansluit op de titel. De keuze hiervoor omdat dit trekt gelijk de aandacht. We wouden het ook een beetje speels maken wat ook een vereiste was om de website wat meer aantrekkelijk te maken. Clean en speels is voornamelijk de reden voor de keuze van het ontwerp. 
+
 ### Detailpage variatie 2
 
 <img width="500" alt="Schermafbeelding 2022-10-13 om 21 29 31" src="https://user-images.githubusercontent.com/90189750/195692013-a5709321-93c0-412f-80f6-68619520704c.png">
