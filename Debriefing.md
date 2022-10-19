@@ -2,10 +2,6 @@
 
 **Contact informatie**
 
-Irene kamp
-
-[i.kamp@hva.nl](mailto:i.kamp@hva.nl)
-
 Datum: 28-09-2022
 Oplevering: 24-10-2022
 
