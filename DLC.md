@@ -76,8 +76,7 @@ Voorbeeld:
 <img width="482" alt="Schermafbeelding 2022-10-13 om 21 10 20" src="https://user-images.githubusercontent.com/90189750/195688090-31e2f307-5656-40d7-9745-0ea55fd61f63.png">
 
 Nandita:
-
-
+Ik heb gewerkt aan de detail page. Hier heb ik de tekst verdeeld in losse componenten. daarna heb ik op basis van een each loop alle data via prismic ingeladen.
 
 
 
